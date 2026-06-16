@@ -3,7 +3,10 @@ replicaCount: 1
 image:
   repository: nisansala23/go-web-app
   pullPolicy: IfNotPresent
-  tag: "latest"
+
+  
+  tag: "27608759592"
+
 
 imagePullSecrets: []
 nameOverride: ""
