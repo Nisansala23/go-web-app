@@ -20,3 +20,9 @@
 # Go workspace file
 go.work
 go.work.sum
+
+# Ignore sensitive Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform/
+main
