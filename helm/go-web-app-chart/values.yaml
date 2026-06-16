@@ -5,7 +5,7 @@ image:
   pullPolicy: IfNotPresent
 
   
-  tag: "27608759592"
+  tag: "27624457938"
 
 
 imagePullSecrets: []
