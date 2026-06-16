@@ -10,48 +10,61 @@
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            min-height: 100vh;
+            color: #333;
         }
-
         header {
-            background-color: #333;
+            background-color: #1a1a2e;
             color: #fff;
             padding: 10px 0;
             text-align: center;
+            border-bottom: 2px solid #00d4ff;
         }
-
         nav ul {
             list-style-type: none;
             padding: 0;
         }
-
         nav ul li {
             display: inline;
             margin-right: 10px;
         }
-
         nav ul li a {
-            color: #fff;
+            color: #00d4ff;
             text-decoration: none;
+            font-weight: bold;
         }
-
+        nav ul li a:hover {
+            color: #fff;
+        }
         main {
             padding: 20px;
         }
-
         section {
             margin-bottom: 20px;
+            background-color: rgba(255, 255, 255, 0.08);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #00d4ff;
+            color: #e0e0e0;
         }
-
+        section h1, section h2 {
+            color: #00d4ff;
+        }
+        section a {
+            color: #00d4ff;
+        }
         footer {
-            background-color: #333;
+            background-color: #1a1a2e;
             color: #fff;
             text-align: center;
             padding: 10px 0;
             position: fixed;
             bottom: 0;
             width: 100%;
+            border-top: 2px solid #00d4ff;
         }
-    </style>    
+    </style>
 </head>
 <body>
     <header>
@@ -64,26 +77,22 @@
             </ul>
         </nav>
     </header>
-
     <main>
         <section>
             <h1>Learn DevOps from Basics</h1>
-            <p>The main purpose of this website is to guide people on how to learn DevOps 
+            <p>The main purpose of this website is to guide people on how to learn DevOps
                 from basics for Free. We will provide you with the best resources to learn.
             </p>
         </section>
-
         <section>
             <h2>Overview</h2>
-            <p> Zero to Hero courses on all DevOps tools and popular Cloud(AWS and Azure) platform</p>
+            <p>Zero to Hero courses on all DevOps tools and popular Cloud (AWS and Azure) platform</p>
         </section>
-
         <section>
             <h2>Courses Offered</h2>
-            <p>Please look at the <a href="courses">courses</a> section.</p>  
+            <p>Please look at the <a href="courses">courses</a> section.</p>
         </section>
     </main>
-
     <footer>
         <p>&copy; Abhishek.Veeramalla</p>
     </footer>
